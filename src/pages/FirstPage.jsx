@@ -134,8 +134,7 @@ export default function FirstPage() {
         }}
       >
         <Container sx={{ position: "relative", zIndex: 2, textAlign: "center" }}>
-          <Typography
-            component="h1"
+          <Box
             sx={{
               display: "flex",
               flexDirection: "column",
@@ -143,8 +142,8 @@ export default function FirstPage() {
             }}
           >
             <Typography
+              component="h1"
               variant={isMobile ? "h3" : "h1"}
-              component="span"
               sx={{
                 fontWeight: 900,
                 textTransform: "uppercase",
@@ -155,8 +154,8 @@ export default function FirstPage() {
               Sri Padmavathi Crackers
             </Typography>
             <Typography
+              component="h2"
               variant={isMobile ? "h5" : "h3"}
-              component="span"
               sx={{
                 fontWeight: 700,
                 textTransform: "uppercase",
@@ -166,7 +165,7 @@ export default function FirstPage() {
             >
               Premium Quality Crackers in Sivakasi
             </Typography>
-          </Typography>
+          </Box>
           <Box sx={{ display: "flex", gap: 2, justifyContent: "center", flexWrap: "wrap" }}>
             <Button
               variant="contained"

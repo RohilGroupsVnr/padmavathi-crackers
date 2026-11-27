@@ -266,12 +266,27 @@ const ShowProduct = () => {
               <Box
                 sx={{
                   height: "100%",
-                  backgroundImage: `url(${product.imageUrl})`,
-                  backgroundSize: "cover",
-                  backgroundPosition: "center",
                   position: "relative",
+                  overflow: "hidden",
                 }}
               >
+                <Box
+                  component="img"
+                  src={product.imageUrl}
+                  alt={`${product.title} - Sri Padmavathi Sivakasi Crackers`}
+                  width={300}
+                  height={250}
+                  loading="lazy"
+                  decoding="async"
+                  sx={{
+                    width: "100%",
+                    height: "100%",
+                    objectFit: "cover",
+                    position: "absolute",
+                    top: 0,
+                    left: 0,
+                  }}
+                />
                 <Box
                   sx={{
                     position: "absolute",
@@ -333,7 +348,7 @@ const ShowProduct = () => {
                       handleWhatsAppOrder(product.title);
                     }}
                     sx={{
-                      bgcolor: "#25D366", // WhatsApp Green
+                      bgcolor: "#128C7E", // High-contrast WhatsApp Teal (WCAG AA compliant)
                       color: colors.white,
                       fontWeight: 700,
                       fontSize: { xs: "0.7rem", sm: "0.75rem", md: "0.8rem" },
@@ -341,7 +356,7 @@ const ShowProduct = () => {
                       px: { xs: 1.5, sm: 2.5 },
                       borderRadius: "50px",
                       "&:hover": {
-                        bgcolor: "#128C7E",
+                        bgcolor: "#075E54",
                         transform: "scale(1.05)",
                       },
                       transition: "all 0.3s ease",

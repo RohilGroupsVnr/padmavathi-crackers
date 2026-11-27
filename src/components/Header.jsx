@@ -37,9 +37,9 @@ import DownloadPriceList from "../assets/Price-list-25.pdf";
 import logo from "../assets/logo/logo.jpeg";
 
 const navItems = [
-  { label: "HOME", href: "/home" },
+  { label: "HOME", href: "/" },
   { label: "ABOUT", href: "/about" },
-  { label: "QUICK ORDER", href: "/" },
+  { label: "QUICK ORDER", href: "/home" },
   { label: "NEW ARRIVALS", href: "/new-arrivals" },
   { label: "CONTACT", href: "/contact" },
   { label: "BLOGS", href: "/blogs" },
@@ -91,7 +91,7 @@ export default function Header() {
     handleCategoryClose();
     setShowMobileCategories(false);
     if (category === "ALL CATEGORIES") {
-      navigate("/");
+      navigate("/home");
     } else {
       // Find the original category name from productData (case-insensitive)
       const originalCategory = productData.find(
@@ -100,7 +100,7 @@ export default function Header() {
 
       // Navigate with the original category name (not uppercase)
       navigate(
-        `/?category=${encodeURIComponent(originalCategory || category)}`,
+        `/home?category=${encodeURIComponent(originalCategory || category)}`,
       );
     }
   };
@@ -133,7 +133,7 @@ export default function Header() {
           }}
         >
           <Box sx={{ display: "flex", alignItems: "center", gap: 1 }}>
-            <img src={logo} alt="Sri Padmavathi Crackers Logo" style={{ height: "100px", width: "220px", objectFit: "contain", borderRadius: "4px", backgroundColor: "white", padding: "2px" }} />
+            <img src={logo} alt="Sri Padmavathi Crackers Logo" width={220} height={100} style={{ height: "100px", width: "220px", objectFit: "contain", borderRadius: "4px", backgroundColor: "white", padding: "2px" }} />
             <Typography variant="h6" fontWeight={800} fontSize="1.1rem">
               Sri Padmavathi CRACKERS
             </Typography>
@@ -492,8 +492,8 @@ export default function Header() {
           >
             {/* Logo */}
             <Box sx={{ display: "flex", alignItems: "center", gap: 1 }}>
-              <Box component={NavLink} to="/" sx={{ display: "flex", alignItems: "center", textDecoration: "none" }}>
-                <img src={logo} alt="Sri Padmavathi Crackers Logo" style={{ height: "80px", width: "100px", objectFit: "contain", borderRadius: "4px" }} />
+              <Box component={NavLink} to="/" aria-label="Sri Padmavathi Crackers Home" sx={{ display: "flex", alignItems: "center", textDecoration: "none" }}>
+                <img src={logo} alt="Sri Padmavathi Crackers Logo" width={100} height={80} style={{ height: "80px", width: "100px", objectFit: "contain", borderRadius: "4px" }} />
               </Box>
               <Typography
                 component={NavLink}

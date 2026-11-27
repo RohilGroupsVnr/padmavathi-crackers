@@ -400,6 +400,7 @@ export default function CustomerReviews() {
           <Box>
             <Typography
               variant="h4"
+              component="h2"
               sx={{
                 textAlign: "center",
                 fontWeight: 700,

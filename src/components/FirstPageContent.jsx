@@ -129,7 +129,7 @@ const FirstPageContent = () => {
               }
             }}
           >
-            <Typography variant="h5" sx={{ fontWeight: 800, fontSize: { xs: "1.2rem", md: "1.6rem" }, mb: 1 }}>
+            <Typography variant="h5" component="p" sx={{ fontWeight: 800, fontSize: { xs: "1.2rem", md: "1.6rem" }, mb: 1 }}>
               ✨ Now Taking Orders for the Upcoming Festival! ✨
             </Typography>
             <Typography variant="body1" sx={{ opacity: 0.9, fontWeight: 500 }}>
@@ -186,7 +186,7 @@ const FirstPageContent = () => {
                   >
                     {badge.icon}
                   </Box>
-                  <Typography variant="subtitle2" sx={{ fontWeight: 700, mb: 0.5, color: colors.darkGray }}>
+                  <Typography variant="subtitle2" component="h3" sx={{ fontWeight: 700, mb: 0.5, color: colors.darkGray }}>
                     {badge.title}
                   </Typography>
                   <Typography variant="caption" sx={{ color: colors.gray50, display: "block", lineHeight: 1.2 }}>
@@ -270,6 +270,8 @@ const FirstPageContent = () => {
                 component="img"
                 src={crackersImage}
                 alt="Sri Padmavathi Crackers Sivakasi Showcase"
+                width={600}
+                height={450}
                 loading="lazy"
                 decoding="async"
                 sx={{

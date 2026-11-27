@@ -36,17 +36,17 @@ export default function Footer() {
 
   // Updated Other Pages with navigation paths based on navItems
   const otherPages = [
-    { name: "HOME", path: "/home" },
+    { name: "HOME", path: "/" },
     { name: "ABOUT", path: "/about" },
-    { name: "QUICK ORDER", path: "/" },
+    { name: "QUICK ORDER", path: "/home" },
     { name: "NEW ARRIVALS", path: "/new-arrivals" },
     { name: "CONTACT", path: "/contact" },
     { name: "BLOGS", path: "/blogs" },
     { name: "FAQ", path: "/faq" },
-    { name: "Online Crackers Sivakasi", path: "/" },
-    { name: "Sivakasi Crackers Online", path: "/" },
-    { name: "Online Crackers Purchase", path: "/" },
-    { name: "Online Crackers 80% Discount", path: "/" },
+    { name: "Online Crackers Sivakasi", path: "/home" },
+    { name: "Sivakasi Crackers Online", path: "/home" },
+    { name: "Online Crackers Purchase", path: "/home" },
+    { name: "Online Crackers 80% Discount", path: "/home" },
   ];
 
   // Updated Tags with navigation paths
@@ -90,7 +90,7 @@ export default function Footer() {
           {/* Contact Us Section */}
           <Box sx={{ flex: 1 }}>
             <Box sx={{ mb: 2 }}>
-              <img src={logo} alt="Sri Padmavathi Crackers Logo" style={{ height: "60px", objectFit: "contain", borderRadius: "4px" }} />
+              <img src={logo} alt="Sri Padmavathi Crackers Logo" width={150} height={60} style={{ height: "60px", width: "150px", objectFit: "contain", borderRadius: "4px" }} />
             </Box>
             <Typography
               variant="h5"

@@ -67,6 +67,7 @@ export default function BrandsLogo() {
       <Container maxWidth="xl">
         <Typography
           variant="h4"
+          component="h2"
           sx={{
             textAlign: "center",
             fontWeight: 700,
@@ -183,8 +184,11 @@ export default function BrandsLogo() {
               <Box
                 component="img"
                 src={brand.image}
-                alt={`${brand.name} logo`}
+                alt={`${brand.name} Fireworks Brand - Sri Padmavathi Crackers Sivakasi`}
+                width={180}
+                height={100}
                 loading="lazy"
+                decoding="async"
                 sx={{
                   width: "80%",
                   height: "80%",

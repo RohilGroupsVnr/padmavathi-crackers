@@ -124,7 +124,11 @@ const MobileProductRow = React.memo(({ product, qty, onQtyChange, onPreview, ind
         <Box
           component="img"
           src={product.image}
-          alt={product.name}
+          alt={`${product.name} - Sivakasi Crackers`}
+          width={45}
+          height={45}
+          loading="lazy"
+          decoding="async"
           sx={{
             width: 45,
             height: 45,
@@ -227,7 +231,11 @@ const MobileProductRow = React.memo(({ product, qty, onQtyChange, onPreview, ind
         <Box
           component="img"
           src={product.image}
-          alt={product.name}
+          alt={`${product.name} - Sivakasi Crackers`}
+          width={70}
+          height={70}
+          loading="lazy"
+          decoding="async"
           sx={{
             width: 70,
             height: 70,
@@ -854,8 +862,8 @@ export default function QuickOrderPage() {
   return (
     <Box sx={{ width: "100%", bgcolor: colors.white, pb: { xs: 15, sm: 12 } }}>
       <Helmet>
-        <title>Quick Order | Sri Padmavathi Crackers - Sivakasi Crackers Price List 2026</title>
-        <meta name="description" content="View the full Sivakasi crackers price list 2026 and place your order quickly online. Wholesale prices on all premium fireworks with fast delivery." />
+        <title>Sivakasi Crackers Price List 2026 | Quick Order - Sri Padmavathi Crackers</title>
+        <meta name="description" content="View the official Sivakasi Crackers Price List 2026 and buy premium fireworks online at direct wholesale rates. Safe packaging & fast delivery across India." />
         <link rel="canonical" href="https://www.sripadmavathicrackers.com/home" />
       </Helmet>
       {/* Banner */}
@@ -878,6 +886,8 @@ export default function QuickOrderPage() {
           loop
           muted
           playsInline
+          preload="none"
+          poster={bannerImage}
           sx={{
             position: "absolute",
             top: 0,
@@ -904,10 +914,11 @@ export default function QuickOrderPage() {
         {/* Content */}
         <Box sx={{ position: "relative", zIndex: 2 }}>
           <Typography
+            component="h1"
             variant={isMobile ? "h4" : "h2"}
             sx={{ fontWeight: "bold", mb: 2 }}
           >
-            Quick Order
+            Sivakasi Crackers Price List 2026
           </Typography>
           <Breadcrumbs
             separator="›"
@@ -930,6 +941,7 @@ export default function QuickOrderPage() {
         sx={{ px: { xs: 0, sm: 2 }, py: { xs: 2, md: 4 } }}
       >
         <Typography
+          component="h2"
           variant="h3"
           align="center"
           sx={{
@@ -2012,7 +2024,9 @@ export default function QuickOrderPage() {
               <Box
                 component="img"
                 src={previewImage.image}
-                alt={previewImage.name}
+                alt={`${previewImage.name} - Sivakasi Crackers`}
+                loading="lazy"
+                decoding="async"
                 sx={{
                   width: "100%",
                   maxHeight: "90vh",

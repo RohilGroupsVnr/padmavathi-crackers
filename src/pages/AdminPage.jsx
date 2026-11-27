@@ -1551,6 +1551,7 @@ const AdminPage = () => {
                       <Box
                         component="img"
                         src={product.image}
+                        alt={product.name || "Product"}
                         sx={{ 
                           position: 'absolute', 
                           top: 0, 
@@ -1647,6 +1648,9 @@ const AdminPage = () => {
                         <Box
                           component="img"
                           src={product.image}
+                          alt={product.name || "Product"}
+                          width={50}
+                          height={50}
                           sx={{ width: 50, height: 50, objectFit: "contain", borderRadius: 1 }}
                         />
                       </TableCell>

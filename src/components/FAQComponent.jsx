@@ -333,6 +333,7 @@ const FAQComponent = () => {
                         }}
                       >
                         <Typography
+                          component="h3"
                           sx={{
                             fontWeight: 600,
                             fontSize: { xs: "1rem", md: "1.1rem" },

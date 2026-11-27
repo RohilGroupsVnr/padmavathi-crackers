@@ -512,7 +512,11 @@ const AboutText = () => {
               <Box
                 component="img"
                 src={section.image}
-                alt={section.title}
+                alt={`${section.title} - Sri Padmavathi Crackers Sivakasi`}
+                width={600}
+                height={400}
+                loading="lazy"
+                decoding="async"
                 sx={{
                   width: "100%",
                   height: "100%",
